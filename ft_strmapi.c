@@ -49,8 +49,10 @@ char	test_strmapi_tolower(unsigned int i, char c)
 
 int	main()
 {
-	printf("\"hello!\" : \"%s\"\n", ft_strmapi("HELLO!", test_strmapi_tolower));	
-	printf("\"BOOYA!\" : \"%s\"\n", ft_strmapi("booya!", test_strmapi_toupper));
+	printf("\"hello!\" : ");
+	printf("\"%s\"\n", ft_strmapi("HELLO!", test_strmapi_tolower));
+	printf("\"BOOYA!\" : ");
+	printf("\"%s\"\n", ft_strmapi("booya!", test_strmapi_toupper));
 	return (0);	
 }
 */

@@ -82,9 +82,11 @@ int	main()
 
 	printf("\n\n=========== TESTING LSTLAST  ============\n\n");
 	if (*((int*)(ft_lstlast(begin)->content)) == 0)
-		printf("OK: expected list->content to be %d, got %d.\n", 0, *((int*)(ft_lstlast(begin)->content)));
+		printf("OK: expected list->content to be %d, ");
+		printf("got %d.\n", 0, *((int*)(ft_lstlast(begin)->content)));
 	else
-		printf("Try again: expected list->content to be %d, got %d.\n", 0, *((int*)(ft_lstlast(begin)->content)));
+		printf("Try again: expected list->content to be %d, ");
+		printf("got %d.\n", 0, *((int*)(ft_lstlast(begin)->content)));
 
 	printf("\n\n=========== TESTING LSTADD_BACK  ============\n\n");
 	i = 0;

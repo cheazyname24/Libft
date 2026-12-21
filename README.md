@@ -1,13 +1,13 @@
-# libft
-
-
-## About
 This activity has been created as port of the 42 curriculum by aboriske. This is the first project, which is about rebuilding basic functions of the C standard library from scratch, which will be used for later projects in the 42 cursus.
+
+# Libft
 
 ## Instructions
 ``make`` to compile the functions
 
-## Included Functions
+## Resources
+
+### Included Functions
 
 The library includes both functions from the standard C library as well as additional ones that are either not part of the standard C library, or present in a different form.
 
