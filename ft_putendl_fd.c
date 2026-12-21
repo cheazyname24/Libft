@@ -17,3 +17,15 @@ void	ft_putendl_fd(char *s, int fd)
 	ft_putstr_fd(s, fd);
 	ft_putchar_fd('\n', fd);
 }
+
+/*
+int	main()
+{
+	ft_putendl_fd("Hello World!", 1);
+	int fd1 = open("testing/testputendl.txt", O_WRONLY | O_CREAT, 0777);
+	ft_putendl_fd("Hello World!", fd1);
+	printf("\nCheck /testing/testputendl.txt file. Should have \"Hello World!\".\n");
+	close(fd1);
+	return (0);
+}
+*/

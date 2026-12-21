@@ -22,3 +22,15 @@ void	ft_putstr_fd(char *s, int fd)
 		s++;
 	}
 }
+
+/*
+int	main()
+{
+	ft_putstr_fd("Hello World!", 1);
+	int fd0 = open("testing/testputstr.txt", O_WRONLY | O_CREAT, 0777);
+	ft_putstr_fd("Hello World!", fd0);
+	printf("\nCheck /testing/testputstr.txt file. Should have \"Hello World!\".\n");
+	close(fd0);
+	return (0);
+}
+*/

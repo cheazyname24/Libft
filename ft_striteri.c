@@ -25,3 +25,23 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 		i++;
 	}
 }
+
+/*
+void	test_striteri_print(unsigned int i, char *c)
+{
+	i--;
+	write(1, c, 1);
+}
+
+void	main()
+{
+	ft_putstr("\"Hello!\" : \"");
+	ft_striteri("Hello!", test_striteri_print);
+	ft_putstr("\"\n");
+	ft_putstr("\"BOOYA!\" : \"");
+	ft_striteri("BOOYA!", test_striteri_print);
+	ft_putstr("\"\n");
+	return (0);
+}
+
+*/

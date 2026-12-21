@@ -68,5 +68,7 @@ Functions for linked list management:
 
 Use ``man [function name]`` for further information
 
+Run ``cc -Wall -Wextra -Werror ft_lstnew.c ft_lstsize.c ft_lstadd_back.c ft_lstadd_front.c ft_lstclear.c ft_lstdelone.c ft_lstiter.c ft_lstlast.c ft_lstmap.c -o test && ./test`` after having deleted the comments on ft_lstnew.c to test the lists.
+
 ### Use of AI
 AI was not used for writing code for this project.

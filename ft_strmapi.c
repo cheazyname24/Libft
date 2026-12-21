@@ -33,3 +33,24 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	res[i] = '\0';
 	return (res);
 }
+
+/*
+char	test_strmapi_toupper(unsigned int i, char c)
+{
+	i--;
+	return (ft_toupper(c));
+}
+
+char	test_strmapi_tolower(unsigned int i, char c)
+{
+	i--;
+	return (ft_tolower(c));
+}
+
+int	main()
+{
+	printf("\"hello!\" : \"%s\"\n", ft_strmapi("HELLO!", test_strmapi_tolower));	
+	printf("\"BOOYA!\" : \"%s\"\n", ft_strmapi("booya!", test_strmapi_toupper));
+	return (0);	
+}
+*/
