@@ -66,8 +66,7 @@ Functions for linked list management:
 - ft_lstiter
 - ft_lstmap
 
-### Resources
-Use ``man [function name]``
+Use ``man [function name]`` for further information
 
 ### Use of AI
 AI was not used for writing code for this project.
