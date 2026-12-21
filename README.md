@@ -1,9 +1,7 @@
 *This activity has been created as part of the 42 curriculum by aboriske.*
 
-# Libft
-
 # Description
-This is the first project, which is about rebuilding basic functions of the C standard library from scratch, which will be used for later projects in the 42 cursus.
+This is libft, the first project, which is about rebuilding basic functions of the C standard library from scratch, which will be used for later projects in the 42 cursus.
 
 # Instructions
 ``make`` to compile the functions

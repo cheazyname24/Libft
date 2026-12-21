@@ -17,7 +17,6 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <stdint.h>
-# include <stdio.h>
 
 /* ---------------	LISTS		--------------- */
 typedef struct s_list
