@@ -65,3 +65,9 @@ Functions for linked list management:
 - ft_lstclear
 - ft_lstiter
 - ft_lstmap
+
+### Resources
+Use ``man [function name]``
+
+### Use of AI
+AI was not used for writing code for this project.
