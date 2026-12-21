@@ -10,11 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t	ft_strlen(const char *string);
-
-size_t	ft_strlcpy(char *dst, const char *src, size_t size);
+#include "libft.h"
 
 char	*ft_strdup(const char *src)
 {
@@ -28,3 +24,20 @@ char	*ft_strdup(const char *src)
 	ft_strlcpy(dup, src, (len + 1));
 	return (dup);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	char *dup;
+
+	if (argc != 2)
+	{
+		printf("Incorrect amount of arguments!\n");
+		return (0);
+	}
+	printf("Original : %s\n", argv[1]);
+	dup = ft_strdup(argv[1]);
+	printf("Duplicate: %s\n", dup);
+	return (0);
+}
+*/

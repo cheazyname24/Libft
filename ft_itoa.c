@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 static size_t	nbrlen(long n)
 {
@@ -57,3 +57,18 @@ char	*ft_itoa(int nb)
 	}
 	return (res);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	char	*res;
+	if (argc != 2)
+	{
+		printf("Invalid amount of arguments!\n");
+		return (0);
+	}
+	res = ft_itoa(atoi(argv[1]));
+	printf("%s\n", res);
+	return (0);
+}
+*/

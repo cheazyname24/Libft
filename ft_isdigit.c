@@ -10,6 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_isdigit(int c)
 {
 	if (c >= '0' && c <= '9')
@@ -17,3 +19,13 @@ int	ft_isdigit(int c)
 	else
 		return (0);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	if (argc != 2)
+		return (0);
+	printf("%d\n", ft_isdigit(*argv[1]));
+	return (0);
+}
+*/

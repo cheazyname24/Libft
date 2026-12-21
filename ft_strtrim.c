@@ -10,11 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t	ft_strlen(const char *str);
-
-size_t	ft_strlcpy(char *dst, const char *src, size_t size);
+#include "libft.h"
 
 static int	issep(char c, const char *set)
 {
@@ -50,3 +46,19 @@ char	*ft_strtrim(char const *s1, char const *set)
 	ft_strlcpy(trim, &s1[start], (end - start));
 	return (trim);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	char	*trim;
+
+	if (argc != 3)
+	{
+		printf("Invalid amount of arguments!\n");
+		return (0);
+	}
+	trim = ft_strtrim(argv[1], argv[2]);
+	printf("%s\n", trim);
+	return (0);
+}
+*/

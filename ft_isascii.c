@@ -10,6 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_isascii(int c)
 {
 	if (c >= 0 && c <= 127)
@@ -17,3 +19,13 @@ int	ft_isascii(int c)
 	else
 		return (0);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	if (argc != 2)
+		return (0);
+	printf("%d\n", ft_isascii(*argv[1]));
+	return (0);
+}
+*/

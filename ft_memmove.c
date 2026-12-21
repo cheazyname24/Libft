@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memmove(void *dst, const void *src, size_t n)
 {
@@ -36,3 +36,15 @@ void	*ft_memmove(void *dst, const void *src, size_t n)
 	}
 	return (dst);
 }
+
+/*
+int	main()
+{
+	char a[100] = "abcdefgh";
+
+	printf("Before: %s\n", a);
+	ft_memove(a + 3, a, 8);
+	printf("After : %s\n", a);
+	return (0);
+}
+*/

@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 size_t	ft_strlen(const char *str)
 {
@@ -21,3 +21,13 @@ size_t	ft_strlen(const char *str)
 		i++;
 	return (i);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	if (argc != 2)
+		return (0);
+	printf("%d\n", ft_strlen(argv[1]));
+	return (0);
+}
+*/

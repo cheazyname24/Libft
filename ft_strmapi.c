@@ -10,24 +10,22 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
+	int		i = 0;
+	int		len;
 	char	*res;
-	size_t	len;
-	size_t	i;
 
 	len = ft_strlen(s);
-	res = malloc(sizeof(char) * (len + 1));
+	res = malloc(ft_strlen(s) + sizeof(char));
 	if (!res)
 		return (NULL);
-	i = 0;
-	while (i < len)
+	while (s[i])
 	{
 		res[i] = (*f)(i, s[i]);
 		i++;
 	}
-	res[len] = '\0';
 	return (res);
 }

@@ -10,6 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_isalpha(int c)
 {
 	if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'))
@@ -17,3 +19,13 @@ int	ft_isalpha(int c)
 	else
 		return (0);
 }
+
+/*
+int	main(int argc, char **argv)
+{
+	if (argc != 2)
+		return (0);
+	printf("%d\n", ft_isalpha(*argv[1]));
+	return (0);
+}	
+*/
