@@ -12,14 +12,14 @@
 
 #include "libft.h"
 
-static int	issep(char c, const char *set)
+static int	is_set(char c, char const *set)
 {
-	size_t	i;
+	int	i;
 
 	i = 0;
 	while (set[i])
 	{
-		if (c == set[i])
+		if (set[i] == c)
 			return (1);
 		i++;
 	}
@@ -28,23 +28,22 @@ static int	issep(char c, const char *set)
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	size_t	len;
-	size_t	i;
 	size_t	start;
 	size_t	end;
-	char	*trim;
 
-	len = ft_strlen(s1);
-	i = 0;
-	while (issep(s1[i], set))
-		i++;
-	start = i;
-	while (issep(s1[len - 1], set))
-		len--;
-	end = len;
-	trim = malloc(sizeof(char) * ((end - start) + 1));
-	ft_strlcpy(trim, &s1[start], (end - start));
-	return (trim);
+	if (!s1)
+		return (ft_strdup(""));
+	if (!set)
+		return (ft_strdup(s1));
+	start = 0;
+	end = ft_strlen(s1);
+	while (is_set(s1[start], set))
+		start++;
+	if (start == end)
+		return (ft_strdup(""));
+	while (is_set(s1[end - 1], set))
+		end--;
+	return (ft_substr(s1, start, end - start));
 }
 
 /*

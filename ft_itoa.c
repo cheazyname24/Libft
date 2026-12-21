@@ -30,7 +30,6 @@ static size_t	nbrlen(long n)
 	return (len);
 }
 
-
 char	*ft_itoa(int nb)
 {
 	long	n;

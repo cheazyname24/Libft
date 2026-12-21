@@ -14,19 +14,17 @@
 
 void	*ft_calloc(size_t num, size_t size)
 {
-	char		*ptr;
-	size_t		i;
+	void	*res;
+	size_t	total;
 
-	ptr = malloc(num * size);
-	if (!ptr)
+	if (size != 0 && num > SIZE_MAX / size)
 		return (NULL);
-	i = 0;
-	while (i < (num * size))
-	{
-		ptr[i] = '\0';
-		i++;
-	}
-	return ((void *)ptr);
+	total = num * size;
+	res = malloc(total);
+	if (!res)
+		return (NULL);
+	ft_bzero(res, total);
+	return (res);
 }
 
 /*
