@@ -11,7 +11,7 @@ This activity has been created as port of the 42 curriculum by aboriske. This is
 
 The library includes both functions from the standard C library as well as additional ones that are either not part of the standard C library, or present in a different form.
 
-Functions to check and manipulate characters:
+Functions for checking and manipulating characters:
 - ft_isalpha
 - ft_isdigit
 - ft_isalnum
@@ -20,7 +20,7 @@ Functions to check and manipulate characters:
 - ft_toupper
 - ft_tolower
 
-Functions to manipulate strings:
+Functions for string manipulation:
 - ft_strlen
 - ft_strlcpy
 - ft_strlcat
@@ -35,7 +35,7 @@ Functions to manipulate strings:
 - ft_strmapi
 - ft_striteri
 
-Functions to manipulate memory:
+Functions for memory management:
 - ft_calloc
 - ft_memset
 - ft_bzero
@@ -45,18 +45,17 @@ Functions to manipulate memory:
 - ft_memcmp
 - ft_strdup
 
-Functions for numbers:
+Functions for number manipulation:
 - ft_atoi
 - ft_itoa
 
-Functions to write to a file descriptor
+Functions for writing file descriptors
 - ft_putchar_fd
 - ft_putstr_fd
 - ft_putendl_fd
 - ft_putnbr_fd
 
-### Bonus Functions
-The bonus functions of libft deal with list manipulation. This part is worth an extra 25% to the final grade.
+Functions for linked list management:
 - ft_lstnew
 - ft_lstadd_front
 - ft_lstsize
