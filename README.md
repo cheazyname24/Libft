@@ -1,13 +1,16 @@
-This activity has been created as port of the 42 curriculum by aboriske. This is the first project, which is about rebuilding basic functions of the C standard library from scratch, which will be used for later projects in the 42 cursus.
+*This activity has been created as part of the 42 curriculum by aboriske.*
 
 # Libft
 
-## Instructions
+# Description
+This is the first project, which is about rebuilding basic functions of the C standard library from scratch, which will be used for later projects in the 42 cursus.
+
+# Instructions
 ``make`` to compile the functions
 
-## Resources
+# Resources
 
-### Included Functions
+## Included Functions
 
 The library includes both functions from the standard C library as well as additional ones that are either not part of the standard C library, or present in a different form.
 
@@ -70,5 +73,5 @@ Use ``man [function name]`` for further information
 
 Run ``cc -Wall -Wextra -Werror ft_lstnew.c ft_lstsize.c ft_lstadd_back.c ft_lstadd_front.c ft_lstclear.c ft_lstdelone.c ft_lstiter.c ft_lstlast.c ft_lstmap.c -o test && ./test`` after having deleted the comments on ft_lstnew.c to test the lists.
 
-### Use of AI
+## Use of AI
 AI was not used for writing code for this project.
